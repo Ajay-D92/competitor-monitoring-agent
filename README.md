@@ -44,7 +44,9 @@ Then if you want more:
 
 ## What the output looks like
 
-See `outputs/sample-report.html` for a rendered example (Area Rug category, generated during development).
+See the sample report rendered in your browser: [open rendered HTML](https://html-preview.github.io/?url=https://github.com/Ajay-D92/competitor-monitoring-agent/blob/main/outputs/sample-report.html).
+
+The raw HTML is at [`outputs/sample-report.html`](outputs/sample-report.html) (GitHub shows source, not the rendered page).
 
 The report leads with one decision:
 
